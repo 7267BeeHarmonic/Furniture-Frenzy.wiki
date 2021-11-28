@@ -1,3 +1,4 @@
+* Manafolds
 # Furniture
 * [Chairs](https://github.com/7267BeeHarmonic/Furniture-Frenzy/wiki/Chairs)
 * Gamer Chair
