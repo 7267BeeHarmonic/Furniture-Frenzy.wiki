@@ -1,5 +1,5 @@
 # Furniture
-* Chairs
+* [Chairs](https://github.com/7267BeeHarmonic/Furniture-Frenzy/wiki/Chairs)
 * Gamer Chair
 * Table
 * Cabinets
