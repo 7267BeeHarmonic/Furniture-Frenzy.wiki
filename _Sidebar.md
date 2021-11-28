@@ -3,6 +3,6 @@
 * [Chairs](https://github.com/7267BeeHarmonic/Furniture-Frenzy/wiki/Chairs)
 * Gamer Chair
 * Table
-* Cabinets
+* [Cabinets](https://github.com/7267BeeHarmonic/Furniture-Frenzy/wiki/Cabinet)
 # Decore
-* [Plate](https://github.com/7267BeeHarmonic/Furniture-Frenzy/wiki/Plates)
+* [Plates](https://github.com/7267BeeHarmonic/Furniture-Frenzy/wiki/Plates)
