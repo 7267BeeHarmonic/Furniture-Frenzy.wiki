@@ -8,3 +8,4 @@
 ![](https://media.discordapp.net/attachments/914336482855125033/914339902966104064/Minecraft__1.16.5_-_Singleplayer_11_27_2021_8_11_39_PM.png)
 ![](https://media.discordapp.net/attachments/914336482855125033/914339903150645328/Minecraft__1.16.5_-_Singleplayer_11_27_2021_8_11_52_PM.png)
 # Trivia
+The first thing added to the mod was the chairs
