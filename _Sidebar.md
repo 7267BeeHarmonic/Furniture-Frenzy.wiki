@@ -5,4 +5,4 @@
 * Table
 * Cabinets
 # Decore
-* Plate
+* [Plate](https://github.com/7267BeeHarmonic/Furniture-Frenzy/wiki/Plates)
